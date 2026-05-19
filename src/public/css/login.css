@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fff;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+}
+
+.header {
+    background-color: #000;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    padding: 72px 0 80px;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 65px;
+}
+
+.form-container {
+    width: min(680px, calc(100vw - 64px));
+}
+
+.form-group {
+    margin-bottom: 58px;
+}
+
+.form-group:last-of-type {
+    margin-bottom: 105px;
+}
+
+.form-label {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 12px;
+}
+
+.form-input {
+    width: 100%;
+    height: 60px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    padding: 0 14px;
+    font-size: 16px;
+    outline: none;
+}
+
+.form-input-large {
+    height: 60px;
+}
+
+.form-input:focus {
+    border-color: #333;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.form-error {
+    display: block;
+    color: #e00;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 60px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #222;
+}
+
+.register-link {
+    display: block;
+    margin-top: 26px;
+    text-align: center;
+    color: #0073cc;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .main {
+        padding-top: 64px;
+        padding-bottom: 72px;
+    }
+
+    .page-title {
+        margin-bottom: 88px;
+    }
+
+    .form-group {
+        margin-bottom: 48px;
+    }
+
+    .form-group:last-of-type {
+        margin-bottom: 88px;
+    }
+}

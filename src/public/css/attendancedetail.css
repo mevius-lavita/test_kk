@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    background-color: #f0eff2;
+}
+
+.header {
+    background-color: #000;
+    padding: 0 30px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo {
+    height: 40px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header-nav form {
+    margin: 0;
+}
+
+.logout-button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+}
+
+.main {
+    width: min(900px, calc(100vw - 64px));
+    margin: 0 auto;
+    padding: 93px 0 100px;
+    min-height: calc(100vh - 80px);
+}
+
+/* タイトル行 */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 51px;
+}
+
+.title-bar {
+    width: 5px;
+    height: 40px;
+    background-color: #000;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
+
+.alert-success {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    background-color: #e7f7ec;
+    border: 1px solid #7fcf9b;
+    border-radius: 6px;
+    color: #185c32;
+    font-size: 14px;
+}
+
+.alert-error {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    background-color: #fdeaea;
+    border: 1px solid #eba3a3;
+    border-radius: 6px;
+    color: #8f1f1f;
+    font-size: 14px;
+}
+
+.alert-error ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.field-error {
+    margin-top: 8px;
+    color: #d93025;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.4;
+}
+
+/* 詳細カード */
+.detail-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 32px 40px;
+    margin-bottom: 32px;
+    border: 1px solid #e1e1e1;
+}
+
+.detail-card.pending {
+    padding: 32px 40px;
+    margin-top: 42px;
+    margin-bottom: 25px;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detail-table th,
+.detail-table td {
+    padding: 35px 0;
+    text-align: left;
+    border-bottom: 1px solid #e1e1e1;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.detail-table th {
+    color: #737373;
+    width: 293px;
+    padding-left: 64px;
+    padding-right: 0;
+    white-space: nowrap;
+}
+
+.detail-table td {
+    color: #000;
+    padding-left: 64px;
+    padding-right: 0;
+}
+
+.date-value {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.date-year,
+.date-day {
+    display: inline-block;
+    width: 103px;
+    min-width: 103px;
+    text-align: center;
+}
+
+.detail-table .row-remarks th,
+.detail-table .row-remarks td {
+    padding-top: 17px;
+    padding-bottom: 17px;
+}
+
+.detail-table tbody tr:last-child th,
+.detail-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.detail-table.pending tbody tr:last-child th,
+.detail-table.pending tbody tr:last-child td {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+/* 日付表示 */
+.date-sep {
+    display: inline-block;
+    width: 110px;
+    text-align: center;
+}
+
+/* 時間入力フィールド */
+.time-input {
+    display: inline-block;
+    width: 103px;
+    height: 29px;
+    padding: 0;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    background-color: #fff;
+    min-width: 103px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    line-height: 29px;
+}
+
+.time-input[type="time"] {
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.time-text {
+    display: inline-block;
+    min-width: 103px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+
+.time-sep {
+    display: inline-block;
+    width: 110px;
+    text-align: center;
+    margin: 0;
+}
+
+/* 備考ボックス / textarea */
+.remarks-box {
+    width: 316px;
+    max-width: 316px;
+    padding: 12px 16px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    background-color: #fff;
+    min-height: 72px;
+    height: 72px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    resize: none;
+    line-height: 1.5;
+}
+
+.remarks-box:disabled {
+    background-color: #f5f5f5;
+    opacity: 0.6;
+}
+
+.remarks-text {
+    min-height: 65px;
+    max-width: 282px;
+    width: 282px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    line-height: 1.5;
+}
+
+/* 修正ボタン */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 36px;
+}
+
+.btn-edit {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    width: 130px;
+    min-width: 130px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 50px;
+    padding: 0;
+    letter-spacing: 3.3px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    flex: 0 0 auto;
+}
+
+.btn-edit:hover {
+    background-color: #333;
+}
+
+.btn-edit:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+input:disabled,
+textarea:disabled {
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.alert-pending {
+    margin-top: 25px;
+    width: 355px;
+    margin-left: auto;
+    margin-right: -14px;
+    text-align: right;
+    color: rgba(255, 0, 0, 0.5);
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    line-height: 1.5;
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .header {
+        padding: 0 24px;
+    }
+
+    .header-nav {
+        gap: 32px;
+    }
+
+    .main {
+        padding-top: 93px;
+        padding-bottom: 92px;
+    }
+
+    .title-row {
+        margin-bottom: 51px;
+    }
+
+    .detail-card {
+        padding: 32px 40px;
+        margin-bottom: 32px;
+    }
+
+    .detail-table th {
+        width: 293px;
+        padding-left: 64px;
+        padding-right: 0;
+    }
+
+    .detail-table td {
+        padding-left: 64px;
+    }
+
+    .date-value {
+        gap: 0;
+    }
+
+    .time-input {
+        width: 103px;
+        min-width: 103px;
+    }
+
+    .time-sep {
+        width: 110px;
+    }
+
+    .alert-pending {
+        width: 355px;
+        margin-right: -14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-nav {
+        gap: 20px;
+    }
+
+    .header-nav a,
+    .logout-button {
+        font-size: 18px;
+    }
+
+    .main {
+        width: calc(100vw - 32px);
+        padding: 20px 0;
+    }
+
+    .title {
+        font-size: 24px;
+    }
+
+    .detail-card {
+        padding: 20px;
+    }
+
+    .detail-table th,
+    .detail-table td {
+        padding: 15px 0;
+        font-size: 14px;
+    }
+
+    .detail-table th {
+        width: 80px;
+        padding-right: 40px;
+    }
+
+    .time-input {
+        min-width: 80px;
+        width: 80px;
+        height: 32px;
+        line-height: 32px;
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .remarks-box {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .btn-edit {
+        font-size: 16px;
+        padding: 12px 30px;
+        min-width: 100px;
+    }
+
+    .alert-pending {
+        width: auto;
+        margin-right: 0;
+    }
+}

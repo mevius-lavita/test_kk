@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fff;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+}
+
+/* ヘッダー */
+.header {
+    background-color: #000;
+    height: 82px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+}
+
+/* メインコンテンツ */
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: calc(100vh - 82px);
+    padding: 40px 24px;
+}
+
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 960px;
+}
+
+.auth-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 960px;
+    text-align: center;
+}
+.auth-message {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 60px;
+}
+
+.auth-btn {
+    display: inline-block;
+    width: 257px;
+    height: 69px;
+    background-color: #d9d9d9;
+    border: 1px solid #000;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 40px;
+    transition: background-color 0.2s;
+}
+
+.auth-btn:hover {
+    background-color: #c0c0c0;
+}
+
+/* 再送リンク */
+.resend-link {
+    font-size: 20px;
+    color: #0073cc;
+    text-decoration: none;
+}
+
+.resend-link:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .auth-message {
+        margin-bottom: 52px;
+    }
+
+    .auth-btn {
+        margin-bottom: 34px;
+    }
+}

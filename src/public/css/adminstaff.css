@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f0eff2;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #000;
+}
+
+.header {
+    height: 80px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+    display: block;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.logout-button {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+.main {
+    width: 900px;
+    margin: 0 auto;
+    padding: 126px 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 94px;
+}
+
+.title-bar {
+    display: block;
+    width: 5px;
+    height: 40px;
+    background: #000;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.table-card {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 10px;
+    overflow: hidden;
+    min-height: 317px;
+}
+
+.staff-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.col-name { width: 230px; }
+.col-email { width: 430px; }
+.col-detail { width: auto; }
+
+.staff-table thead tr {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.staff-table th {
+    height: 44px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.15em;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.staff-table tbody tr {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.staff-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.staff-table td {
+    height: 45px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.15em;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.staff-table th:nth-child(2),
+.staff-table td:nth-child(2) {
+    white-space: nowrap;
+}
+
+.td-detail a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px;
+    color: #737373;
+    font-size: 16px;
+}

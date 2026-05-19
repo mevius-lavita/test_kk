@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f0eff2;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #000;
+}
+
+/* ===== Header ===== */
+.header {
+    height: 80px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+    display: block;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.logout-button {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* ===== Main ===== */
+.main {
+    width: min(900px, calc(100vw - 64px));
+    margin: 0 auto;
+    padding: 92px 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ===== Title ===== */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 51px;
+}
+
+.title-bar {
+    display: block;
+    width: 5px;
+    height: 40px;
+    background: #000;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ===== Month nav ===== */
+.month-nav {
+    width: 100%;
+    height: 60px;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    margin-bottom: 46px;
+}
+
+.month-arrow {
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    text-decoration: none;
+    letter-spacing: 0.15em;
+}
+
+.month-center {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.calendar-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 13px;
+    height: 13px;
+}
+
+.calendar-icon-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.month-label {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+    letter-spacing: 0.12em;
+}
+
+/* ===== Table card ===== */
+.table-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.list-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Column widths */
+.col-date   { width: 184px; }
+.col-time   { width: 130px; }
+.col-detail { width: auto; }
+
+.list-table thead tr {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.list-table th {
+    padding: 8px 0 8px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.12em;
+    text-align: left;
+}
+
+.list-table th:first-child,
+.list-table td:first-child {
+    padding-left: 34px;
+}
+
+.list-table th:nth-child(n+2),
+.list-table td:nth-child(n+2) {
+    padding-left: 0;
+}
+
+.list-table tbody tr {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.list-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.list-table td {
+    padding: 9px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.12em;
+}
+
+.td-detail a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px;
+    color: #737373;
+    font-size: 16px;
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .header {
+        padding: 0 24px;
+    }
+
+    .header-nav {
+        gap: 32px;
+    }
+
+    .main {
+        padding-top: 92px;
+        padding-bottom: 92px;
+    }
+
+    .title-row {
+        margin-bottom: 50px;
+    }
+
+    .month-nav {
+        margin-bottom: 40px;
+    }
+}

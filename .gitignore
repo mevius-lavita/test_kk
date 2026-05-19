@@ -1,0 +1,8 @@
+docker/mysql/data/
+src/vendor/
+src/node_modules/
+src/.env
+src/storage/logs/*.log
+src/storage/framework/views/*.php
+src/storage/framework/cache/data/*
+src/storage/framework/sessions/*

@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    background-color: #f0eff2;
+    color: #000;
+}
+
+.header {
+    background-color: #000;
+    padding: 0 30px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo {
+    height: 40px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header-nav form {
+    margin: 0;
+}
+
+.logout-button {
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.main {
+    width: 900px;
+    margin: 78px auto 0;
+}
+
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.title-bar {
+    width: 4px;
+    height: 40px;
+    background: #000;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.status-tabs {
+    height: 47px;
+    border-bottom: 1px solid #000;
+    display: flex;
+    align-items: flex-start;
+    gap: 74px;
+    margin-bottom: 40px;
+}
+
+.tab {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    line-height: 1;
+    padding-top: 8px;
+}
+
+.tab.is-active {
+    font-weight: 700;
+}
+
+.table-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.request-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.request-table thead tr {
+    border-bottom: 3px solid #e1e1e1;
+}
+
+.request-table tbody tr {
+    border-bottom: 2px solid #e1e1e1;
+}
+
+.request-table th,
+.request-table td {
+    height: 47px;
+    padding: 0 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #737373;
+}
+
+.request-table th:nth-child(1),
+.request-table td:nth-child(1) {
+    width: 95px;
+    padding-left: 24px;
+}
+
+.request-table th:nth-child(2),
+.request-table td:nth-child(2) {
+    width: 88px;
+}
+
+.request-table th:nth-child(3),
+.request-table td:nth-child(3) {
+    width: 110px;
+}
+
+.request-table th:nth-child(4),
+.request-table td:nth-child(4) {
+    width: 100px;
+}
+
+.request-table th:nth-child(5),
+.request-table td:nth-child(5) {
+    width: 105px;
+}
+
+.request-table th:nth-child(6),
+.request-table td:nth-child(6) {
+    width: 74px;
+}
+
+.td-detail a {
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .header {
+        padding: 0 24px;
+    }
+
+    .header-nav {
+        gap: 32px;
+    }
+
+    .main {
+        width: min(900px, calc(100vw - 64px));
+        padding-top: 72px;
+    }
+
+    .title-row {
+        margin-bottom: 50px;
+    }
+
+    .status-tabs {
+        gap: 60px;
+        margin-bottom: 44px;
+    }
+}

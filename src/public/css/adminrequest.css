@@ -1,0 +1,222 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f0eff2;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #000;
+}
+
+/* ---- Header ---- */
+.header {
+    height: 80px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+    display: block;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.logout-button {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* ---- Main ---- */
+.main {
+    width: 900px;
+    margin: 0 auto;
+    padding: 92px 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ---- Title ---- */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 50px;
+}
+
+.title-bar {
+    display: block;
+    width: 5px;
+    height: 40px;
+    background: #000;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ---- Detail Card ---- */
+.detail-card {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.col-label {
+    width: 293px;
+}
+
+.col-value {
+    width: auto;
+}
+
+.detail-table tr {
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.detail-table tr:last-child {
+    border-bottom: none;
+}
+
+.detail-table th,
+.detail-table td {
+    height: 62px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.detail-table th {
+    padding-left: 64px;
+    color: #737373;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.detail-table td {
+    color: #000;
+    padding-right: 64px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.date-value,
+.time-value {
+    white-space: nowrap;
+}
+
+.date-year {
+    display: inline-block;
+    min-width: 132px;
+}
+
+.date-day {
+    display: inline-block;
+    min-width: 118px;
+}
+
+.time-part {
+    display: inline-block;
+    min-width: 114px;
+}
+
+.tilde {
+    display: inline-block;
+    width: 88px;
+    text-align: center;
+}
+
+/* ---- Approve button ---- */
+.approve-row {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 38px;
+}
+
+.approve-button {
+    width: 130px;
+    height: 50px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.approve-button--done {
+    background: #696969;
+    cursor: default;
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .header {
+        padding: 0 24px;
+    }
+
+    .header-nav {
+        gap: 32px;
+    }
+
+    .main {
+        padding-top: 92px;
+    }
+
+    .title-row {
+        margin-bottom: 50px;
+    }
+
+    .detail-card {
+        border-radius: 10px;
+    }
+
+    .detail-table th,
+    .detail-table td {
+        height: 62px;
+    }
+
+    .approve-row {
+        margin-top: 38px;
+    }
+}

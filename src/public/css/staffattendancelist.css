@@ -1,0 +1,229 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f0eff2;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #000;
+}
+
+.header {
+    height: 80px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+    display: block;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.logout-button {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.main {
+    width: 900px;
+    margin: 0 auto;
+    padding: 91px 0 83px;
+}
+
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 47px;
+}
+
+.title-bar {
+    display: block;
+    width: 5px;
+    height: 40px;
+    background: #000;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.month-nav-card {
+    width: 100%;
+    height: 60px;
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 46px;
+    padding: 0 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.month-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #737373;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.month-arrow {
+    opacity: 0.45;
+}
+
+.month-center {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.calendar-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+}
+
+.calendar-icon-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.month-link-next {
+    text-align: right;
+}
+
+.month-label {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.table-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    min-height: 1506px;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.col-date { width: 190px; }
+.col-time { width: 133px; }
+.col-break { width: 133px; }
+.col-total { width: 133px; }
+.col-detail { width: auto; }
+
+.attendance-table thead tr {
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.attendance-table th {
+    height: 46px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.15em;
+    text-align: left;
+    padding-left: 55px;
+    vertical-align: middle;
+}
+
+.attendance-table th:not(:first-child) {
+    padding-left: 0;
+    text-align: center;
+}
+
+.attendance-table tbody tr {
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.attendance-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.attendance-table td {
+    height: 47px;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.15em;
+    text-align: left;
+    vertical-align: middle;
+    padding-left: 55px;
+}
+
+.attendance-table td:not(:first-child) {
+    padding-left: 0;
+    text-align: center;
+}
+
+.td-detail a,
+.detail-text {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.csv-row {
+    margin-top: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.csv-button {
+    width: 184px;
+    height: 50px;
+    border-radius: 5px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}

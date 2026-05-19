@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f0eff2;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    color: #000;
+}
+
+/* ===== Header ===== */
+.header {
+    height: 80px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px 0 25px;
+}
+
+.header-logo {
+    height: 36px;
+    display: block;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.logout-button {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* ===== Main ===== */
+.main {
+    width: 900px;
+    margin: 0 auto;
+    padding: 78px 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ===== Title ===== */
+.title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 57px;
+}
+
+.title-bar {
+    display: block;
+    width: 5px;
+    height: 36px;
+    background: #000;
+    border-radius: 2px;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ===== Day nav ===== */
+.day-nav {
+    width: 100%;
+    height: 60px;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    margin-bottom: 46px;
+}
+
+.day-arrow {
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    text-decoration: none;
+    letter-spacing: 0.15em;
+}
+
+.day-center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.calendar-icon {
+    width: 25px;
+    height: 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendar-icon-image {
+    width: 25px;
+    height: 25px;
+    display: block;
+    object-fit: contain;
+}
+
+.day-label {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* ===== Table card ===== */
+.table-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.list-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.col-name   { width: 180px; }
+.col-time   { width: 130px; }
+.col-detail { width: auto; }
+
+.list-table thead tr {
+    border-bottom: 3px solid #f0eff2;
+}
+
+.list-table th {
+    padding: 22px 0 20px 18px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.15em;
+    text-align: left;
+}
+
+.list-table tbody tr {
+    border-bottom: 2px solid #f0eff2;
+}
+
+.list-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.list-table td {
+    padding: 18px 0 17px 18px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #737373;
+    letter-spacing: 0.15em;
+}
+
+.td-detail a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px;
+    color: #737373;
+    font-size: 16px;
+}
