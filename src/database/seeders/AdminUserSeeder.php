@@ -16,10 +16,10 @@ class AdminUserSeeder extends Seeder
     public function run()
     {
         Admin::updateOrCreate(
-            ['email' => 'honda.r.0312@gmail.com'],
+            ['email' => 'test@test.com'],
             [
                 'name' => '管理者',
-                'password' => Hash::make('3798baka'),
+                'password' => Hash::make('password'),
             ]
         );
     }
